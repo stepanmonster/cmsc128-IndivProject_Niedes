@@ -1,0 +1,21 @@
+<!-- template for other html pages-->
+
+<!-- lines 8 and 9 are template engine of Flask, it creates a block in the template 
+where we insert our code for all the other pages that inherit this template-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content = "ie-edge">
+    <!-- link to stylesheet-->
+    <link rel = "stylesheet" href = "{{ url_for('static', filename = 'css/main.css') }}">
+    
+    {% block head %}{% endblock %}
+    
+</head>
+<body>
+    {% block body %}{% endblock %}
+</body>
+</html>
